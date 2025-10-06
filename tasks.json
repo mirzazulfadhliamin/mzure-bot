@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Kalkulus - Kuis Pekan 3",
+    "deadline": "7/10/2025 23:59",
+    "course": "Kalkulus"
+  },
+  {
+    "id": 2,
+    "name": "Statistika - Tugas Mandiri",
+    "deadline": "9/10/2025 23:59",
+    "course": "Statistika"
+  },
+  {
+    "id": 3,
+    "name": "Pendidikan Pancasila - P4 (Kelompok)",
+    "deadline": "11/10/2025 23:00",
+    "course": "Pancasila"
+  }
+]
